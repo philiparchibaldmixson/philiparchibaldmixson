@@ -1,163 +1,143 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Filipe%20dos%20Reis%20Santos&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full%20Stack%20Developer%20|%20Software%20Engineering%20Student&descSize=18&descAlignY=52"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Filipe%20dos%20Reis%20Santos&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Analista%20de%20Sistemas%20%7C%20Engenharia%20de%20Software%20%7C%20Engenharia%20Civil&descSize=16&descAlignY=60" alt="Cabeçalho" />
 
-<!-- Typing SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=D4AF37&center=true&vCenter=true&random=false&width=600&lines=%F0%9F%8F%9B%EF%B8%8F+Building+digital+temples+with+code;%F0%9F%92%BB+React+%7C+TypeScript+%7C+Node.js+%7C+PHP;%F0%9F%8C%8D+Creator+of+L%C3%ADngua+Academy;%F0%9F%8E%93+Software+Engineering+%40+Gran+Centro" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+o+Filipe+%F0%9F%91%8B;Analista+de+Sistemas+%F0%9F%92%BB;Estudante+de+Engenharia+de+Software+%F0%9F%9A%80;Estudante+de+Engenharia+Civil+%F0%9F%8F%97%EF%B8%8F;Construindo+interfaces+web+e+ensinando+idiomas+%F0%9F%8C%8E" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<!-- Social Badges -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/filipedosreissantos)
-[![Portfolio](https://img.shields.io/badge/Portfolio-1A3A5C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/philiparchibaldmixson)
-[![Língua Academy](https://img.shields.io/badge/Língua_Academy-D4AF37?style=for-the-badge&logo=bookstack&logoColor=white)](https://www.linguaacademy.com.br)
+![Visitas](https://komarev.com/ghpvc/?username=philiparchibaldmixson&label=Visitas&color=0e75b6&style=for-the-badge)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/philiparchibaldmixson)
+[![E-mail](https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:philiparchibaldmixson@outlook.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/philiparchibaldmixson/)
+[![Língua Academy](https://img.shields.io/badge/L%C3%ADngua%20Academy-1A1A2E?style=for-the-badge&logo=googletranslate&logoColor=white)](https://www.linguaacademy.com.br)
+
+🇧🇷 **Português** · 🇺🇸 [English](#-english)
 
 </div>
 
 ---
 
-## 🏛️ About Me
+## 👨‍💻 Sobre mim
 
-```javascript
-const filipe = {
-    location: "Brasil 🇧🇷",
-    education: {
-        degree: "Bacharelado em Engenharia de Software",
-        institution: "Gran Centro Universitário",
-        status: "Em andamento (2025-2029)"
-    },
-    currentFocus: ["React", "TypeScript", "System Architecture"],
-    funFact: "Apaixonado pela cultura greco-romana e filosofia antiga ⚱️"
-};
-```
+Construo **interfaces web** e tenho projetos **em produção**: o **Língua Academy**, o **ITABLOG** e o **ITAFLIX**, além de diversas interfaces publicadas aqui no GitHub.
 
-<img align="right" width="300" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+### 🎯 Objetivos
 
-- 🔭 Trabalhando em **projetos front-end modernos**
-- 🌱 Aprofundando conhecimentos em **Engenharia de Software**
-- 🎓 Formado em **Análise e Desenvolvimento de Sistemas**
-- 🌍 Criador da **[Língua Academy](https://www.linguaacademy.com.br)**
-- 💬 Pergunte-me sobre **React, TypeScript, PHP**
-- ⚡ Filosofia: *"A excelência não é um ato, mas um hábito."* — Aristóteles
-
-<br clear="both"/>
+- 🌎 Ensinar idiomas por meio do **Língua Academy**
+- 🎓 Concluir as graduações em **Engenharia de Software** e **Engenharia Civil**
+- ✍️ Dar continuidade ao **ITABLOG**
+- 🏗️ Unir o melhor dos dois mundos — engenharia civil e engenharia de software — com a possível criação de um software **BIM**, **CAD** ou **ambos**
 
 ---
 
-## 🛠️ Tech Stack
+## 🚀 Projetos em destaque
+
+| Projeto | Descrição | Link |
+| :-- | :-- | :-: |
+| 🌍 **Língua Academy** | Plataforma de cursos de idiomas | [Acessar](https://www.linguaacademy.com.br) |
+| 📝 **ITABLOG** | Blog de temas diversos | [Acessar](https://www.linguaacademy.com.br/ITABLOG) |
+| 🎬 **ITAFLIX** | Plataforma de streaming | [Acessar](https://www.linguaacademy.com.br/ITAFLIX/public_html/) |
+| 🛠️ **Youshop Nexus** | MCP para captura e melhoria de incidentes | [Acessar](https://youshop-nexus-mcp.vercel.app/) |
+
+---
+
+## 🛠️ Tecnologias
 
 <div align="center">
 
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### Backend
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
-### Database & Tools
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-
-</div>
-
----
-<!--
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=filipedosreissantos&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_radius=10&bg_color=0D1117&title_color=D4AF37&icon_color=D4AF37&text_color=C9D1D9"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=filipedosreissantos&layout=compact&langs_count=8&theme=tokyonight&border_radius=10&bg_color=0D1117&title_color=D4AF37&text_color=C9D1D9"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=filipedosreissantos&theme=tokyonight&background=0D1117&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&border_radius=10" alt="GitHub Streak"/>
-</div>
-
----
--->
-## 🚀 Featured Projects
-
-<div align="center">
-
-| Projeto | Descrição | Tech Stack |
-|---------|-----------|------------|
-| 🌍 **[Língua Academy](https://www.linguaacademy.com.br)** | Plataforma de cursos de idiomas com 5 línguas | PHP, MySQL, JavaScript |
-| 📊 **[Admin Dashboard](https://github.com/filipedosreissantos/PROJETOS/tree/main/admin-dashboard)** | Dashboard administrativo com autenticação e CRUD | React, TypeScript, TanStack Query |
-| 🛒 **[NEONSHOP](https://github.com/filipedosreissantos/PROJETOS/tree/main/ecommerce-front)** | E-commerce futurista cyberpunk/neon | React, TypeScript, Tailwind |
-| 🏛️ **[Nile Chat](https://github.com/filipedosreissantos/PROJETOS/tree/main/chat-ui)** | Chat em tempo real com tema egípcio | React, TypeScript, Zustand |
-| 📈 **[Observability Kit](https://github.com/filipedosreissantos/PROJETOS/tree/main/observability-kit)** | Solução de observabilidade para React | React, TypeScript, Web Vitals |
-| 🏛️ **[Portfólio](https://filipedosreissantos.github.io)** | Site pessoal com tema greco-romano | HTML, CSS, JavaScript |
-| 🏛️ **[Calculadora](https://github.com/filipedosreissantos/MENTALCARECOLOMBIA)** | Projeto de calculadora para vaga na Mental Care Colômbia | HTML, CSS, JavaScript, NodeJS, Python, Java |
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 </div>
 
 ---
 
-## 🎓 Education
-
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://img.shields.io/badge/✓_Concluído-556B2F?style=for-the-badge" alt="Concluído"/><br/>
-      <strong>Análise e Desenvolvimento de Sistemas</strong><br/>
-      <sub>Universidade Pitágoras Unopar Anhanguera</sub><br/>
-      <sub>📅 2022 - 2024</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="https://img.shields.io/badge/📚_Em_Andamento-1A3A5C?style=for-the-badge" alt="Em Andamento"/><br/>
-      <strong>Engenharia de Software</strong><br/>
-      <sub>Gran Centro Universitário</sub><br/>
-      <sub>📅 2025 - 2029</sub>
-    </td>
-  </tr>
-</table>
-
----
-
-## 📫 Connect with Me
+## 📊 Estatísticas do GitHub
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-linguaslatinas.com%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:linguaslatinas.com@gmail.com)
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=philiparchibaldmixson&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=philiparchibaldmixson&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=filipedosreissantos&label=Profile%20Views&color=D4AF37&style=for-the-badge" alt="Profile Views"/>
+<img src="https://streak-stats.demolab.com?user=philiparchibaldmixson&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
 ---
 
+## 🐍 Contribuições
+
 <div align="center">
 
-### 💭 Quote of the Day
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Conhece-te%20a%20ti%20mesmo&author=Or%C3%A1culo%20de%20Delfos" alt="Quote"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/philiparchibaldmixson/philiparchibaldmixson/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/philiparchibaldmixson/philiparchibaldmixson/output/github-snake.svg" />
+  <img alt="Snake animation" src="https://raw.githubusercontent.com/philiparchibaldmixson/philiparchibaldmixson/output/github-snake.svg" />
+</picture>
 
 </div>
 
-<!-- <div align="center">
+---
 
-### 💭 Videos of projects
-<video width="630" height="300" src="https://github.com/filipedosreissantos/PROJETOS/blob/main/chat-ui/video.mp4" controls></video>
-<video width="630" height="300" src="https://github.com/filipedosreissantos/PROJETOS/blob/main/ecommerce-front/video.mp4" controls></video>
-<video width="630" height="300" src="https://github.com/filipedosreissantos/PROJETOS/blob/main/observability-kit/video.mp4" controls></video>
+## 📫 Contato
 
-</div> -->
+- 💼 LinkedIn: [philiparchibaldmixson](https://www.linkedin.com/in/philiparchibaldmixson)
+- 📧 E-mail: [philiparchibaldmixson@outlook.com](mailto:philiparchibaldmixson@outlook.com)
+- 📸 Instagram: [@philiparchibaldmixson](https://www.instagram.com/philiparchibaldmixson/)
+- 🌍 Língua Academy: [linguaacademy.com.br](https://www.linguaacademy.com.br)
 
+<div align="center">
 
-<!-- Footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer"/>
+> *"A melhor forma de prever o futuro é construí-lo."*
+
+</div>
+
+---
+
+## 🇺🇸 English
+
+### 👨‍💻 About me
+
+I'm **Filipe dos Reis Santos** — Systems Analyst, Software Engineering student and Civil Engineering student. I build **web interfaces** and have several projects **in production**: **Língua Academy**, **ITABLOG** and **ITAFLIX**, plus many more interfaces published on GitHub.
+
+### 🎯 Goals
+
+- 🌎 Teach languages through **Língua Academy**
+- 🎓 Finish my **Software Engineering** and **Civil Engineering** degrees
+- ✍️ Keep growing **ITABLOG**
+- 🏗️ Combine the best of civil engineering and software engineering, possibly building a **BIM** and/or **CAD** software
+
+### 🚀 Featured projects
+
+| Project | Description | Link |
+| :-- | :-- | :-: |
+| 🌍 **Língua Academy** | Language courses platform | [Visit](https://www.linguaacademy.com.br) |
+| 📝 **ITABLOG** | Blog on various topics | [Visit](https://www.linguaacademy.com.br/ITABLOG) |
+| 🎬 **ITAFLIX** | Streaming platform | [Visit](https://www.linguaacademy.com.br/ITAFLIX/public_html/) |
+| 🛠️ **Youshop Nexus** | MCP for incident capture and improvement | [Visit](https://youshop-nexus-mcp.vercel.app/) |
+
+### 📫 Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/philiparchibaldmixson) · [E-mail](mailto:philiparchibaldmixson@outlook.com) · [Instagram](https://www.instagram.com/philiparchibaldmixson/)
+
+<div align="center">
+
+> *"The best way to predict the future is to build it."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="Rodapé" />
+
+</div>
