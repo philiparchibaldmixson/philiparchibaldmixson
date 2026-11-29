@@ -39,7 +39,7 @@ Construo **interfaces web** e tenho projetos **em produção**: o **Língua Acad
 | :-- | :-- | :-: |
 | 🌍 **Língua Academy** | Plataforma de cursos de idiomas | [Acessar](https://www.linguaacademy.com.br) |
 | 📝 **ITABLOG** | Blog de temas diversos | [Acessar](https://www.linguaacademy.com.br/ITABLOG) |
-| 🎬 **ITAFLIX** | Plataforma de streaming | [Acessar](https://www.linguaacademy.com.br/ITAFLIX/public_html/) |
+| 🎬 **ITAFLIX** | Plataforma de streaming | [Acessar](https://linguaacademy.com.br/ITAFLIX-PHP/public_html/) |
 | 🛠️ **Youshop Nexus** | MCP para captura e melhoria de incidentes | [Acessar](https://youshop-nexus-mcp.vercel.app/) |
 
 ---
@@ -127,7 +127,7 @@ I'm **Filipe dos Reis Santos** — Systems Analyst, Software Engineering student
 | :-- | :-- | :-: |
 | 🌍 **Língua Academy** | Language courses platform | [Visit](https://www.linguaacademy.com.br) |
 | 📝 **ITABLOG** | Blog on various topics | [Visit](https://www.linguaacademy.com.br/ITABLOG) |
-| 🎬 **ITAFLIX** | Streaming platform | [Visit](https://www.linguaacademy.com.br/ITAFLIX/public_html/) |
+| 🎬 **ITAFLIX** | Streaming platform | [Visit](https://linguaacademy.com.br/ITAFLIX-PHP/public_html/) |
 | 🛠️ **Youshop Nexus** | MCP for incident capture and improvement | [Visit](https://youshop-nexus-mcp.vercel.app/) |
 
 ### 📫 Get in touch
