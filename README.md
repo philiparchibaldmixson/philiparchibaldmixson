@@ -1,28 +1,28 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:ff0080,33:7928ca,66:2afadf,100:00dc82&height=240&section=header&text=Filipe%20dos%20Reis%20Santos&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=%E2%9C%A8%20Analista%20de%20Sistemas%20%E2%80%A2%20Eng.%20de%20Software%20%E2%80%A2%20Eng.%20Civil%20%E2%9C%A8&descSize=18&descAlignY=60" alt="Cabeçalho" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Filipe%20dos%20Reis%20Santos&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Analista%20de%20Sistemas%20%7C%20Engenharia%20de%20Software%20%7C%20Engenharia%20Civil&descSize=16&descAlignY=60" alt="Cabeçalho" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=800&color=FF0080&center=true&vCenter=true&width=750&lines=Ol%C3%A1%2C+eu+sou+o+Filipe+%F0%9F%91%8B;Analista+de+Sistemas+%F0%9F%92%BB;Estudante+de+Eng.+de+Software+%F0%9F%9A%80;Estudante+de+Eng.+Civil+%F0%9F%8F%97%EF%B8%8F;Interfaces+web+%2B+Idiomas+%F0%9F%8C%88" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+o+Filipe+%F0%9F%91%8B;Analista+de+Sistemas+%F0%9F%92%BB;Estudante+de+Engenharia+de+Software+%F0%9F%9A%80;Estudante+de+Engenharia+Civil+%F0%9F%8F%97%EF%B8%8F;Construindo+interfaces+web+e+ensinando+idiomas+%F0%9F%8C%8E" alt="Typing SVG" />
 </a>
 
-<br/><br/>
+<br/>
 
-![Visitas](https://komarev.com/ghpvc/?username=philiparchibaldmixson&label=Visitas&color=ff0080&style=for-the-badge)
+![Visitas](https://komarev.com/ghpvc/?username=philiparchibaldmixson&label=Visitas&color=0e75b6&style=for-the-badge)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/philiparchibaldmixson)
 [![E-mail](https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:philiparchibaldmixson@outlook.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/philiparchibaldmixson/)
-[![Língua Academy](https://img.shields.io/badge/L%C3%ADngua%20Academy-7928ca?style=for-the-badge&logo=googletranslate&logoColor=white)](https://www.linguaacademy.com.br)
+[![Língua Academy](https://img.shields.io/badge/L%C3%ADngua%20Academy-1A1A2E?style=for-the-badge&logo=googletranslate&logoColor=white)](https://www.linguaacademy.com.br)
 
 🇧🇷 **Português** · 🇺🇸 [English](#-english)
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
-
 </div>
 
-## 🌈 Sobre mim
+---
 
-Construo **interfaces web** 🎨 e tenho projetos **em produção**: o **Língua Academy**, o **ITABLOG** e o **ITAFLIX**, além de diversas interfaces publicadas aqui no GitHub.
+## 👨‍💻 Sobre mim
+
+Construo **interfaces web** e tenho projetos **em produção**: o **Língua Academy**, o **ITABLOG** e o **ITAFLIX**, além de diversas interfaces publicadas aqui no GitHub.
 
 ### 🎯 Objetivos
 
@@ -31,18 +31,18 @@ Construo **interfaces web** 🎨 e tenho projetos **em produção**: o **Língua
 - ✍️ Dar continuidade ao **ITABLOG**
 - 🏗️ Unir o melhor dos dois mundos — engenharia civil e engenharia de software — com a possível criação de um software **BIM**, **CAD** ou **ambos**
 
-<div align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></div>
+---
 
 ## 🚀 Projetos em destaque
 
 | Projeto | Descrição | Link |
 | :-- | :-- | :-: |
-| 🌍 **Língua Academy** | Plataforma de cursos de idiomas | [![Acessar](https://img.shields.io/badge/Acessar-ff0080?style=flat-square)](https://www.linguaacademy.com.br) |
-| 📝 **ITABLOG** | Blog de temas diversos | [![Acessar](https://img.shields.io/badge/Acessar-7928ca?style=flat-square)](https://www.linguaacademy.com.br/ITABLOG) |
-| 🎬 **ITAFLIX** | Plataforma de streaming | [![Acessar](https://img.shields.io/badge/Acessar-e50914?style=flat-square)](https://www.linguaacademy.com.br/ITAFLIX-PHP/public_html/) |
-| 🛠️ **Youshop Nexus** | MCP para captura e melhoria de incidentes | [![Acessar](https://img.shields.io/badge/Acessar-00dc82?style=flat-square)](https://youshop-nexus-mcp.vercel.app/) |
+| 🌍 **Língua Academy** | Plataforma de cursos de idiomas | [Acessar](https://www.linguaacademy.com.br) |
+| 📝 **ITABLOG** | Blog de temas diversos | [Acessar](https://www.linguaacademy.com.br/ITABLOG) |
+| 🎬 **ITAFLIX** | Plataforma de streaming | [Acessar](https://linguaacademy.com.br/ITAFLIX-PHP/public_html/) |
+| 🛠️ **Youshop Nexus** | MCP para captura e melhoria de incidentes | [Acessar](https://youshop-nexus-mcp.vercel.app/) |
 
-<div align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></div>
+---
 
 ## 🛠️ Tecnologias
 
@@ -64,30 +64,34 @@ Construo **interfaces web** 🎨 e tenho projetos **em produção**: o **Língua
 
 </div>
 
-<div align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></div>
+---
 
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=philiparchibaldmixson&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=philiparchibaldmixson&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top Languages" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=philiparchibaldmixson&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=philiparchibaldmixson&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
 
-<img src="https://streak-stats.demolab.com?user=philiparchibaldmixson&theme=radical&hide_border=true" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=philiparchibaldmixson&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
+
+---
 
 ## 🐍 Contribuições
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/philiparchibaldmixson/philiparchibaldmixson/output/github-snake-colorido-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/philiparchibaldmixson/philiparchibaldmixson/output/github-snake-colorido.svg" />
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/philiparchibaldmixson/philiparchibaldmixson/output/github-snake-colorido.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/philiparchibaldmixson/philiparchibaldmixson/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/philiparchibaldmixson/philiparchibaldmixson/output/github-snake.svg" />
+  <img alt="Snake animation" src="https://raw.githubusercontent.com/philiparchibaldmixson/philiparchibaldmixson/output/github-snake.svg" />
 </picture>
 
 </div>
+
+---
 
 ## 📫 Contato
 
@@ -98,7 +102,7 @@ Construo **interfaces web** 🎨 e tenho projetos **em produção**: o **Língua
 
 <div align="center">
 
-> *"A melhor forma de prever o futuro é construí-lo."* 💡
+> *"A melhor forma de prever o futuro é construí-lo."*
 
 </div>
 
@@ -106,9 +110,9 @@ Construo **interfaces web** 🎨 e tenho projetos **em produção**: o **Língua
 
 ## 🇺🇸 English
 
-### 🌈 About me
+### 👨‍💻 About me
 
-I'm **Filipe dos Reis Santos** — Systems Analyst, Software Engineering student and Civil Engineering student. I build **web interfaces** 🎨 and have several projects **in production**: **Língua Academy**, **ITABLOG** and **ITAFLIX**, plus many more interfaces published on GitHub.
+I'm **Filipe dos Reis Santos** — Systems Analyst, Software Engineering student and Civil Engineering student. I build **web interfaces** and have several projects **in production**: **Língua Academy**, **ITABLOG** and **ITAFLIX**, plus many more interfaces published on GitHub.
 
 ### 🎯 Goals
 
@@ -121,10 +125,10 @@ I'm **Filipe dos Reis Santos** — Systems Analyst, Software Engineering student
 
 | Project | Description | Link |
 | :-- | :-- | :-: |
-| 🌍 **Língua Academy** | Language courses platform | [![Visit](https://img.shields.io/badge/Visit-ff0080?style=flat-square)](https://www.linguaacademy.com.br) |
-| 📝 **ITABLOG** | Blog on various topics | [![Visit](https://img.shields.io/badge/Visit-7928ca?style=flat-square)](https://www.linguaacademy.com.br/ITABLOG) |
-| 🎬 **ITAFLIX** | Streaming platform | [![Visit](https://img.shields.io/badge/Visit-e50914?style=flat-square)](https://www.linguaacademy.com.br/ITAFLIX-PHP/public_html/) |
-| 🛠️ **Youshop Nexus** | MCP for incident capture and improvement | [![Visit](https://img.shields.io/badge/Visit-00dc82?style=flat-square)](https://youshop-nexus-mcp.vercel.app/) |
+| 🌍 **Língua Academy** | Language courses platform | [Visit](https://www.linguaacademy.com.br) |
+| 📝 **ITABLOG** | Blog on various topics | [Visit](https://www.linguaacademy.com.br/ITABLOG) |
+| 🎬 **ITAFLIX** | Streaming platform | [Visit](https://linguaacademy.com.br/ITAFLIX-PHP/public_html/) |
+| 🛠️ **Youshop Nexus** | MCP for incident capture and improvement | [Visit](https://youshop-nexus-mcp.vercel.app/) |
 
 ### 📫 Get in touch
 
@@ -132,8 +136,8 @@ I'm **Filipe dos Reis Santos** — Systems Analyst, Software Engineering student
 
 <div align="center">
 
-> *"The best way to predict the future is to build it."* 💡
+> *"The best way to predict the future is to build it."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0080,33:7928ca,66:2afadf,100:00dc82&height=120&section=footer" alt="Rodapé" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="Rodapé" />
 
 </div>
